@@ -1,0 +1,12 @@
+// 105. Multiplication table of a number
+// Loop-based logic with a fixed example value.
+// Compile: g++ -std=c++17 105_multiplication-table.cpp -o program && ./program
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n = 8;
+    for (int i = 1; i <= 10; i++) cout << n << " x " << i << " = " << n * i << endl;
+    return 0;
+}
